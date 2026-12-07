@@ -100,6 +100,6 @@ Hi, I'm <a href="https://github.com/fantahunph21"> Fantahun Fkadie </a>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" /> <!-- line breaker -->
 
 <p>
- <a href="https://www.linkedin.com/in/fantahun-fkadie/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+ <a href="https://www.linkedin.com/in/fentahun-fkadie" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 </div>
